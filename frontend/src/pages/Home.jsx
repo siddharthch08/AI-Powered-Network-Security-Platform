@@ -12,12 +12,12 @@ export default function Home() {
         {/* Description Card */}
         <div className="card bg-base-100 shadow-lg p-6">
           <h1 className="text-3xl font-bold flex items-center gap-2">
-            🛡️ Botnet Detector
+            🛡️ AI-Powered Network Security Platform
           </h1>
           <p className="mt-4 text-base leading-relaxed">
-            This project is a <span className="font-semibold">Machine Learning powered Botnet Traffic Detector</span>. 
+            This project is a <span className="font-semibold">Machine Learning powered Network Traffic Detector</span>. 
             It is trained on the <span className="font-semibold">CTU-13 dataset</span>, which contains both 
-            normal and malicious (botnet attack) traffic data.
+            normal and malicious traffic data.
           </p>
           <p className="mt-3 text-base leading-relaxed">
             The detector takes <span className="font-semibold">57 space-separated numerical features</span> 
@@ -55,7 +55,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="mt-12 text-center text-sm opacity-80">
         <p>
-          Made with ❤️ by <span className="font-semibold">Siddharth</span>
+          Made with ❤️ by <span className="font-semibold">Team GBU</span>
         </p>
         <a
           href="www.linkedin.com/in/siddharth-chaudhary-cs"
